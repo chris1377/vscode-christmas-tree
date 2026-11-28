@@ -87,3 +87,11 @@ Open the Command Palette (`Ctrl + Shift + P` on Windows/Linux, `Cmd + Shift + P`
 git clone [https://github.com/YOUR-USERNAME/vscode-christmas-tree.git](https://github.com/YOUR-USERNAME/vscode-christmas-tree.git)
 cd vscode-christmas-tree
 npm install
+```
+Open the folder in VS Code and press **`F5`** to launch the Extension Development Host.
+
+---
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
