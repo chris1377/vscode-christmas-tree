@@ -1,0 +1,64 @@
+{
+  "name": "christmas-tree",
+  "displayName": "Christmas Tree",
+  "description": "Decorate your own Christmas tree right inside VS Code",
+  "publisher": "chris1377",
+  "version": "0.0.3",
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.146.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "christmas-tree-container",
+          "title": "Christmas Tree",
+          "icon": "tree-icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "christmas-tree-container": [
+        {
+          "type": "webview",
+          "id": "christmasTreeView",
+          "name": "Christmas Tree"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "christmasTree.toggleSnow",
+        "title": "Christmas: Toggle Snow"
+      },
+      {
+        "command": "christmasTree.resetTree",
+        "title": "Christmas: Reset Tree"
+      }
+    ]
+  },  "scripts": {
+    "lint": "eslint .",
+    "pretest": "npm run lint",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.146.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "24.x",
+    "eslint": "^10.5.0",
+    "@vscode/test-cli": "^0.0.15",
+    "@vscode/test-electron": "^3.0.0"
+  },
+  "overrides": {
+    "diff": "^8.0.4",
+    "serialize-javascript": "^7.0.6"
+  }
+}
